@@ -41,6 +41,7 @@ cc_library_shared {
         "-Werror",
         "-D_GNU_SOURCE",
         "-DHW_VARIANTS_ENABLED",
+        "-DAUDIO_GKI_ENABLED",
     ] + select(soong_config_variable("qtiaudio", "feature_ext_amplifier"), {
         "true": ["-DEXT_AMPLIFIER_ENABLED"],
         default: [],
