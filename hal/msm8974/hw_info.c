@@ -599,7 +599,7 @@ static void update_hardware_info_holi(
         !strncmp(snd_card_name, "holi-9370_aw87xxx-snd-card",
                  sizeof("holi-9370_aw87xxx-snd-card"))) {
         strlcpy(hw_info->name, "holi", sizeof(hw_info->name));
-        hw_info->is_stereo_spkr = false;
+        hw_info->is_stereo_spkr = true;
     } else {
         ALOGW("%s: Not a holi device", __func__);
     }
