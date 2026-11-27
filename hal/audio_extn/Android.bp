@@ -8,8 +8,8 @@ cc_defaults {
     include_dirs: [
         "external/tinyalsa/include",
         "external/tinycompress/include",
-        "hardware/qcom-caf/fogos-legacy-audio/hal",
-        "hardware/qcom-caf/fogos-legacy-audio/hal/msm8974",
+        "vendor/qcom/opensource/audio-hal/primary-hal/hal",
+        "vendor/qcom/opensource/audio-hal/primary-hal/hal/msm8974",
         "system/media/audio_route/include",
         "system/media/audio_utils/include",
     ],
