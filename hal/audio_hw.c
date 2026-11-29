@@ -4274,7 +4274,8 @@ struct pcm* pcm_open_prepare_helper(unsigned int snd_card, unsigned int pcm_devi
     if (pcm_is_ready(pcm)) {
         int ret = pcm_prepare(pcm);
         if (ret < 0) {
-            ALOGE("%s: pcm_prepare returned %d", __func__, ret);
+            ALOGE("%s: pcm_prepare failed on card %u device %u: %s",
+                  __func__, snd_card, pcm_device_id, pcm_get_error(pcm));
             pcm_close(pcm);
             pcm = NULL;
         }
